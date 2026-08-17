@@ -1,0 +1,101 @@
+id,name,category,website_hint
+1,Salesforce,CRM & Sales,developer.salesforce.com
+2,HubSpot,CRM & Sales,developers.hubspot.com
+3,Pipedrive,CRM & Sales,developers.pipedrive.com
+4,Attio,CRM & Sales,docs.attio.com
+5,Twenty,CRM & Sales,twenty.com
+6,Podio,CRM & Sales,developers.podio.com
+7,Zoho CRM,CRM & Sales,zoho.com
+8,Close,CRM & Sales,developer.close.com
+9,Copper,CRM & Sales,developer.copper.com
+10,DealCloud,CRM & Sales,api.docs.dealcloud.com
+11,Zendesk,Support,developer.zendesk.com
+12,Intercom,Support,developers.intercom.com
+13,Freshdesk,Support,developers.freshdesk.com
+14,Front,Support,dev.frontapp.com
+15,Pylon,Support,docs.usepylon.com
+16,LiveAgent,Support,support.liveagent.com
+17,Plain,Support,plain.com
+18,Help Scout,Support,developer.helpscout.com
+19,Gorgias,Support,developers.gorgias.com
+20,Gladly,Support,developer.gladly.com
+21,Slack,Communications,api.slack.com
+22,Twilio,Communications,twilio.com
+23,Zoho Cliq,Communications,zoho.com
+24,Lark,Communications,open.larksuite.com
+25,Pumble,Communications,pumble.com
+26,Discord,Communications,discord.com
+27,Telegram,Communications,core.telegram.org
+28,WhatsApp Business,Communications,developers.facebook.com
+29,Aircall,Communications,developer.aircall.io
+30,Vonage,Communications,developer.vonage.com
+31,Google Ads,Marketing,developers.google.com
+32,Meta Ads,Marketing,developers.facebook.com
+33,LinkedIn Ads,Marketing,learn.microsoft.com
+34,GoHighLevel,Marketing,marketplace.gohighlevel.com
+35,Mailchimp,Marketing,mailchimp.com
+36,Klaviyo,Marketing,developers.klaviyo.com
+37,systeme.io,Marketing,developer.systeme.io
+38,Pinterest,Marketing,developers.pinterest.com
+39,Threads,Marketing,developers.facebook.com
+40,SendGrid,Marketing,twilio.com
+41,Shopify,Ecommerce,shopify.dev
+42,WooCommerce,Ecommerce,woocommerce.github.io
+43,BigCommerce,Ecommerce,developer.bigcommerce.com
+44,Salesforce Commerce Cloud,Ecommerce,developer.salesforce.com
+45,Adobe Commerce,Ecommerce,developer.adobe.com
+46,Squarespace,Ecommerce,developers.squarespace.com
+47,Ecwid,Ecommerce,docs.ecwid.com
+48,Gumroad,Ecommerce,gumroad.com
+49,Amazon SP-API,Ecommerce,developer-docs.amazon.com
+50,fanbasis,Ecommerce,fanbasis.com
+51,DataForSEO,Data & Scraping,docs.dataforseo.com
+52,SE Ranking,Data & Scraping,seranking.com
+53,Ahrefs,Data & Scraping,docs.ahrefs.com
+54,MrScraper,Data & Scraping,docs.mrscraper.com
+55,Apify,Data & Scraping,docs.apify.com
+56,Firecrawl,Data & Scraping,docs.firecrawl.dev
+57,Bright Data,Data & Scraping,docs.brightdata.com
+58,Sherlock,Data & Scraping,github.com
+59,Waterfall.io,Data & Scraping,waterfall.io
+60,Clay,Data & Scraping,clay.com
+61,GitHub,Developer & Infra,docs.github.com
+62,Vercel,Developer & Infra,vercel.com
+63,Netlify,Developer & Infra,docs.netlify.com
+64,Cloudflare,Developer & Infra,developers.cloudflare.com
+65,Supabase,Developer & Infra,supabase.com
+66,Neo4j,Developer & Infra,neo4j.com
+67,Snowflake,Developer & Infra,docs.snowflake.com
+68,MongoDB Atlas,Developer & Infra,mongodb.com
+69,Datadog,Developer & Infra,docs.datadoghq.com
+70,Sentry,Developer & Infra,docs.sentry.io
+71,Notion,Productivity,developers.notion.com
+72,Airtable,Productivity,airtable.com
+73,Linear,Productivity,linear.app
+74,Jira,Productivity,developer.atlassian.com
+75,Asana,Productivity,developers.asana.com
+76,Monday.com,Productivity,developer.monday.com
+77,ClickUp,Productivity,developer.clickup.com
+78,Coda,Productivity,coda.io
+79,Smartsheet,Productivity,developers.smartsheet.com
+80,Harvest,Productivity,help.getharvest.com
+81,Stripe,Finance,docs.stripe.com
+82,Plaid,Finance,plaid.com
+83,Binance,Finance,developers.binance.com
+84,Paygent Connect,Finance,docs.nmi.com
+85,iPayX,Finance,ipayx.ai
+86,QuickBooks,Finance,developer.intuit.com
+87,Xero,Finance,developer.xero.com
+88,Brex,Finance,developer.brex.com
+89,Ramp,Finance,docs.ramp.com
+90,PitchBook,Finance,pitchbook.com
+91,NotebookLM,AI & Media,cloud.google.com
+92,Otter AI,AI & Media,help.otter.ai
+93,Fathom,AI & Media,developers.fathom.ai
+94,Consensus,AI & Media,consensus.app
+95,Reducto,AI & Media,docs.reducto.ai
+96,Devin,AI & Media,docs.devin.ai
+97,Higgsfield,AI & Media,higgsfield.ai
+98,Mermaid CLI,AI & Media,github.com
+99,YouTube Transcript,AI & Media,transcriptapi.com
+100,Grain,AI & Media,grain.com

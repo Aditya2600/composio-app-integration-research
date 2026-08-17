@@ -1,0 +1,9 @@
+node_modules/
+dist/
+research/.venv/
+research/.env
+data/runs/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.uv-cache/
